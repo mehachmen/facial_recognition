@@ -1,0 +1,87 @@
+
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+*.egg
+.pytest_cache/
+.mypy_cache/
+
+# =========================
+# Virtual Environment
+# =========================
+venv/
+.venv/
+env/
+ENV/
+
+# =========================
+# IDE / Editor
+# =========================
+.idea/
+.vscode/
+*.iml
+
+# =========================
+# OS files
+# =========================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# =========================
+# Dlib models
+# =========================
+*.dat
+dlib_face_recognition_resnet_model_v1.dat
+shape_predictor_68_face_landmarks.dat
+
+# =========================
+# Wheel / binary packages
+# =========================
+*.whl
+dlib-19.24.1-cp311-cp311-win_amd64.whl
+
+# =========================
+# Media files (tests)
+# =========================
+*.jpg
+*.jpeg
+*.png
+*.bmp
+*.mp4
+*.avi
+*.mov
+*.mkv
+
+
+test/
+tests_data/
+videos/
+images/
+
+# =========================
+# Face embeddings database
+# =========================
+*.pkl
+*.pickle
+
+# =========================
+# PyInstaller
+# =========================
+build/
+dist/
+*.spec
+
+# =========================
+# Logs
+# =========================
+*.log
+
+# =========================
+# Temporary files
+# =========================
+tmp/
+temp/
